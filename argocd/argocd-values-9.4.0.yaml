@@ -2634,7 +2634,7 @@ server:
     # -- List of hostnames for the HTTPRoute
     # @default -- `[]` (See [values.yaml])
     hostnames:
-      - argocd.devopsdock.site
+      - argocd.theelite7.sbs
     # -- HTTPRoute rules configuration
     # @default -- `[]` (See [values.yaml])
     rules:
