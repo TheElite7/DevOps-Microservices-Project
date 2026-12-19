@@ -37,6 +37,13 @@ jobs:
           password: ${{ secrets.GITHUB_TOKEN }}
 
       # -------------------
+      # Convert GitHub username to lowercase
+      # -------------------
+      - name: Set lowercase image name
+        run: |
+          echo "IMAGE_NAME=ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/microservices-demo/${{ inputs.service }}:sha-${GITHUB_SHA}" >> $GITHUB_ENV
+
+      # -------------------
       # Build Docker image (cached)
       # -------------------
       - name: Build Image
