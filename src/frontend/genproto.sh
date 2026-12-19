@@ -16,7 +16,6 @@
 
 # [START gke_frontend_genproto]
 
-#Pipleline trigger test line
 
 PATH=$PATH:$(go env GOPATH)/bin
 protodir=../../protos
