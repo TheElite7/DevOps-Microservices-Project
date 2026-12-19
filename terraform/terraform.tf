@@ -1,6 +1,6 @@
 terraform {
   backend "s3" {
-    bucket = "devopsdock-terraform-backend-bucket-micro"
+    bucket = "theelite7-terraform-backend-bucket-micro"
     key    = "s3-backend"
     region = "us-east-1"
   }
