@@ -27,7 +27,11 @@ module "eks" {
   version = "~> 21.0"
 
   name               = "terraform-cluster"
+<<<<<<< HEAD
   kubernetes_version = "1.35"
+=======
+  kubernetes_version = "1.34"
+>>>>>>> origin/main
 
   addons = {
     coredns = {}

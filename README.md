@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Project Introduction
 
 # Intro to Online Boutique App
@@ -3291,3 +3292,6 @@ helm install boutique oci://ghcr.io/laxmikantagiri/onlineboutique --version 0.10
                                         End
 ---
 ---
+=======
+# DevOps-Microservices-Project
+>>>>>>> origin/main
