@@ -45,6 +45,10 @@ jobs:
     needs: detect-changes
     if: needs.detect-changes.outputs.services != '[]'
 
+    permissions:
+      contents: read
+      packages: write
+
     strategy:
       fail-fast: false
       matrix:
